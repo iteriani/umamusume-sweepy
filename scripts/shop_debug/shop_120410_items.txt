@@ -1,0 +1,8 @@
+Rich Hand Cream (conf=100.0, gy=508)
+Stamina Manual (conf=100.0, gy=653)
+Reset Whistle (conf=100.0, gy=797)
+Grilled Carrots (conf=100.0, gy=941)
+Stamina Ankle Weights (conf=100.0, gy=1086)
+Stamina Ankle Weights (conf=100.0, gy=1230)
+Motivating Megaphone (conf=100.0, gy=1373)
+Coaching Megaphone (conf=100.0, gy=1518)

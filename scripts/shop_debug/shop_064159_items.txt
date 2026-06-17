@@ -1,0 +1,4 @@
+Power Notepad (conf=100.0, gy=510)
+Stamina Manual (conf=100.0, gy=652)
+Artisan Cleat Hammer (conf=100.0, gy=797)
+Motivating Megaphone (conf=100.0, gy=942)

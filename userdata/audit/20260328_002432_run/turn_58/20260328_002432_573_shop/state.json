@@ -1,0 +1,137 @@
+{
+  "type": "shop_decision",
+  "decision": [
+    "Stamina Manual"
+  ],
+  "turn_info": {
+    "date": 58,
+    "parse_train_info_finish": false,
+    "training_info_list": [
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      }
+    ],
+    "parse_main_menu_finish": false,
+    "uma_attribute": {
+      "speed": 0,
+      "stamina": 0,
+      "power": 0,
+      "will": 0,
+      "intelligence": 0,
+      "skill_point": 0
+    },
+    "remain_stamina": -1,
+    "motivation_level": 0,
+    "medic_room_available": false,
+    "race_available": false,
+    "turn_operation": null,
+    "turn_info_logged": false,
+    "turn_learn_skill_done": false,
+    "aoharu_race_index": 0,
+    "mant_cupcake_checked": true,
+    "mant_coins_read": true
+  },
+  "available_items": [
+    "Pocket Planner",
+    "Smart Scale",
+    "Stamina Ankle Weights",
+    "Speed Ankle Weights",
+    "Speed Training Application",
+    "Stamina Manual"
+  ],
+  "targets_bought": [
+    "Stamina Manual"
+  ],
+  "mant_coins": 40,
+  "mant_afflictions": [],
+  "mant_owned_items": [
+    [
+      "Berry Sweet Cupcake",
+      1
+    ],
+    [
+      "Coaching Megaphone",
+      2
+    ],
+    [
+      "Guts Ankle Weights",
+      1
+    ],
+    [
+      "Master Cleat Hammer",
+      3
+    ],
+    [
+      "Motivating Megaphone",
+      4
+    ],
+    [
+      "Plain Cupcake",
+      1
+    ],
+    [
+      "Reset Whistle",
+      4
+    ],
+    [
+      "Rich Hand Cream",
+      1
+    ],
+    [
+      "Speed Ankle Weights",
+      1
+    ]
+  ]
+}

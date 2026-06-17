@@ -1,0 +1,6 @@
+Reset Whistle (conf=100.0, gy=509)
+Wit Manual (conf=100.0, gy=652)
+Motivating Megaphone (conf=100.0, gy=798)
+Energy Drink MAX (conf=100.0, gy=942)
+Rich Hand Cream (conf=100.0, gy=1084)
+Yummy Cat Food (conf=100.0, gy=1230)

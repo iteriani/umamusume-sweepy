@@ -1,0 +1,5 @@
+Pocket Planner (conf=100.0, gy=508)
+Power Notepad (conf=100.0, gy=652)
+Guts Ankle Weights (conf=100.0, gy=797)
+Pretty Mirror (conf=100.0, gy=940)
+Master Practice Guide (conf=100.0, gy=1083)

@@ -1,0 +1,5 @@
+Grilled Carrots (conf=100.0, gy=508)
+Speed Manual (conf=100.0, gy=652)
+Speed Notepad (conf=100.0, gy=797)
+Master Cleat Hammer (conf=100.0, gy=940)
+Coaching Megaphone (conf=100.0, gy=1085)

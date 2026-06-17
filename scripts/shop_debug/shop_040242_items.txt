@@ -1,0 +1,5 @@
+Guts Ankle Weights (conf=100.0, gy=510)
+Good-Luck Charm (conf=100.0, gy=652)
+Aroma Diffuser (conf=100.0, gy=796)
+Power Ankle Weights (conf=100.0, gy=941)
+Power Training Application (conf=100.0, gy=1085)

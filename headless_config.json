@@ -1,0 +1,18 @@
+{
+  "steam_username": "iteriani",
+  "steam_password": "10201992Aa",
+  "preset_name": "xguri parent",
+  "defaults": {
+    "deck_id": 8,
+    "trainee_card_id": 100402,
+    "trainee_name": "Maruzensky (Summer)",
+    "friend_support_card_id": 30032,
+    "friend_support_name": "Fiery Discipline",
+    "parent_id_1": 6633,
+    "parent_id_2": 6698
+  },
+  "auto_restart": false,
+  "max_steps": 2500,
+  "scenario_id": 4,
+  "use_tp": 30
+}

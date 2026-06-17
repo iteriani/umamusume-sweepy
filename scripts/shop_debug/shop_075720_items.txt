@@ -1,0 +1,5 @@
+Aroma Diffuser (conf=100.0, gy=508)
+Master Cleat Hammer (conf=100.0, gy=653)
+Power Ankle Weights (conf=100.0, gy=798)
+Pretty Mirror (conf=100.0, gy=941)
+Reset Whistle (conf=100.0, gy=1084)

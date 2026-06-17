@@ -1,0 +1,7 @@
+Grilled Carrots (conf=100.0, gy=510)
+Grilled Carrots (conf=100.0, gy=654)
+Vita 20 (conf=100.0, gy=797)
+Guts Manual (conf=100.0, gy=942)
+Vita 20 (conf=100.0, gy=1086)
+Artisan Cleat Hammer (conf=100.0, gy=1231)
+Coaching Megaphone (conf=100.0, gy=1376)

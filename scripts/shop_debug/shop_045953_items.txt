@@ -1,0 +1,8 @@
+Aroma Diffuser (conf=100.0, gy=509)
+Miracle Cure (conf=100.0, gy=652)
+Wit Notepad (conf=100.0, gy=797)
+Stamina Notepad (conf=100.0, gy=940)
+Yummy Cat Food (conf=100.0, gy=1083)
+Berry Sweet Cupcake (conf=100.0, gy=1227)
+Stamina Ankle Weights (conf=100.0, gy=1370)
+Motivating Megaphone (conf=100.0, gy=1514)

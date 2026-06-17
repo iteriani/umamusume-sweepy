@@ -1,0 +1,6 @@
+Guts Ankle Weights (conf=100.0, gy=509)
+Master Cleat Hammer (conf=100.0, gy=652)
+Power Ankle Weights (conf=100.0, gy=797)
+Rich Hand Cream (conf=100.0, gy=940)
+Pretty Mirror (conf=100.0, gy=1085)
+Wit Training Application (conf=100.0, gy=1229)

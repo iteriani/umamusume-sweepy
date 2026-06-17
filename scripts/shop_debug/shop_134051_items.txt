@@ -1,0 +1,8 @@
+Aroma Diffuser (conf=100.0, gy=508)
+Aroma Diffuser (conf=100.0, gy=652)
+Stamina Manual (conf=100.0, gy=797)
+Grilled Carrots (conf=100.0, gy=941)
+Power Ankle Weights (conf=100.0, gy=1086)
+Speed Ankle Weights (conf=100.0, gy=1230)
+Pretty Mirror (conf=100.0, gy=1373)
+Wit Training Application (conf=100.0, gy=1517)

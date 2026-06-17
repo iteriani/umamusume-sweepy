@@ -1,0 +1,7 @@
+Wit Manual (conf=100.0, gy=508)
+Wit Manual (conf=100.0, gy=652)
+Master Cleat Hammer (conf=100.0, gy=796)
+Master Cleat Hammer (conf=100.0, gy=940)
+Artisan Cleat Hammer (conf=100.0, gy=1083)
+Royal Kale Juice (conf=100.0, gy=1228)
+Speed Ankle Weights (conf=100.0, gy=1369)

@@ -1,0 +1,4 @@
+Vita 20 (conf=100.0, gy=509)
+Guts Notepad (conf=100.0, gy=653)
+Vita 20 (conf=100.0, gy=795)
+Motivating Megaphone (conf=100.0, gy=941)

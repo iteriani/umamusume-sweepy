@@ -1,0 +1,3 @@
+Grilled Carrots (conf=100.0, gy=509)
+Artisan Cleat Hammer (conf=100.0, gy=653)
+Power Ankle Weights (conf=100.0, gy=798)

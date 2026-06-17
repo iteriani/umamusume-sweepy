@@ -1,0 +1,7 @@
+Energy Drink MAX EX (conf=100.0, gy=509)
+Speed Ankle Weights (conf=100.0, gy=653)
+Yummy Cat Food (conf=100.0, gy=797)
+Glow Sticks (conf=100.0, gy=940)
+Stamina Ankle Weights (conf=100.0, gy=1084)
+Speed Ankle Weights (conf=100.0, gy=1228)
+Coaching Megaphone (conf=100.0, gy=1372)

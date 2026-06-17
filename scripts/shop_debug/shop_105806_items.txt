@@ -1,0 +1,4 @@
+Pocket Planner (conf=100.0, gy=508)
+Speed Notepad (conf=100.0, gy=652)
+Guts Notepad (conf=100.0, gy=796)
+Guts Manual (conf=100.0, gy=938)

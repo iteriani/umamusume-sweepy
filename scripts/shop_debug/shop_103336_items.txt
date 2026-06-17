@@ -1,0 +1,8 @@
+Energy Drink MAX EX (conf=100.0, gy=509)
+Stamina Scroll (conf=100.0, gy=653)
+Power Manual (conf=100.0, gy=797)
+Good-Luck Charm (conf=100.0, gy=941)
+Smart Scale (conf=100.0, gy=1085)
+Speed Ankle Weights (conf=100.0, gy=1231)
+Guts Ankle Weights (conf=100.0, gy=1375)
+Reporter's Binoculars (conf=100.0, gy=1519)

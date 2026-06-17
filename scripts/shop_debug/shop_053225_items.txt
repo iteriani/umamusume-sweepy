@@ -1,0 +1,7 @@
+Aroma Diffuser (conf=100.0, gy=508)
+Miracle Cure (conf=100.0, gy=653)
+Guts Ankle Weights (conf=100.0, gy=798)
+Stamina Ankle Weights (conf=100.0, gy=942)
+Coaching Megaphone (conf=100.0, gy=1086)
+Master Practice Guide (conf=100.0, gy=1228)
+Stamina Manual (conf=100.0, gy=1372)

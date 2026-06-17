@@ -1,0 +1,7 @@
+Rich Hand Cream (conf=100.0, gy=508)
+Fluffy Pillow (conf=100.0, gy=653)
+Vita 20 (conf=100.0, gy=796)
+Speed Manual (conf=100.0, gy=941)
+Yummy Cat Food (conf=100.0, gy=1086)
+Speed Ankle Weights (conf=100.0, gy=1230)
+Coaching Megaphone (conf=100.0, gy=1374)

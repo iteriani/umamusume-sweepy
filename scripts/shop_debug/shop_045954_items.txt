@@ -1,0 +1,6 @@
+Power Manual (conf=100.0, gy=510)
+Reset Whistle (conf=100.0, gy=652)
+Master Cleat Hammer (conf=100.0, gy=795)
+Guts Scroll (conf=100.0, gy=938)
+Speed Ankle Weights (conf=100.0, gy=1082)
+Empowering Megaphone (conf=100.0, gy=1225)

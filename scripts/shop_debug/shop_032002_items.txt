@@ -1,0 +1,5 @@
+Grilled Carrots (conf=100.0, gy=512)
+Vita 20 (conf=100.0, gy=656)
+Wit Manual (conf=100.0, gy=800)
+Speed Manual (conf=100.0, gy=944)
+Artisan Cleat Hammer (conf=100.0, gy=1089)

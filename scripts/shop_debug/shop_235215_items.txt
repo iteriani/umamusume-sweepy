@@ -1,0 +1,7 @@
+Miracle Cure (conf=100.0, gy=508)
+Grilled Carrots (conf=100.0, gy=652)
+Master Cleat Hammer (conf=100.0, gy=796)
+Stamina Ankle Weights (conf=100.0, gy=940)
+Speed Ankle Weights (conf=100.0, gy=1084)
+Motivating Megaphone (conf=100.0, gy=1227)
+Power Training Application (conf=100.0, gy=1370)

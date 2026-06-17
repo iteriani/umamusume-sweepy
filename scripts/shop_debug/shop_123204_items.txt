@@ -1,0 +1,8 @@
+Energy Drink MAX (conf=100.0, gy=509)
+Stamina Ankle Weights (conf=100.0, gy=653)
+Rich Hand Cream (conf=100.0, gy=796)
+Master Cleat Hammer (conf=100.0, gy=940)
+Stamina Ankle Weights (conf=100.0, gy=1085)
+Stamina Ankle Weights (conf=100.0, gy=1229)
+Stamina Ankle Weights (conf=100.0, gy=1373)
+Pretty Mirror (conf=100.0, gy=1518)

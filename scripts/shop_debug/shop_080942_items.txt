@@ -1,0 +1,6 @@
+Empowering Megaphone (conf=100.0, gy=510)
+Rich Hand Cream (conf=100.0, gy=652)
+Smart Scale (conf=100.0, gy=797)
+Stamina Manual (conf=100.0, gy=941)
+Speed Ankle Weights (conf=100.0, gy=1086)
+Speed Ankle Weights (conf=100.0, gy=1230)

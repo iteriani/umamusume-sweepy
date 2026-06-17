@@ -1,0 +1,6 @@
+Fluffy Pillow (conf=100.0, gy=509)
+Smart Scale (conf=100.0, gy=652)
+Grilled Carrots (conf=100.0, gy=795)
+Grilled Carrots (conf=100.0, gy=939)
+Guts Ankle Weights (conf=100.0, gy=1084)
+Coaching Megaphone (conf=100.0, gy=1228)

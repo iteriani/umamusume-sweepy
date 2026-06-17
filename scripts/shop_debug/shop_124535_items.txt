@@ -1,0 +1,7 @@
+Guts Ankle Weights (conf=100.0, gy=510)
+Empowering Megaphone (conf=100.0, gy=655)
+Smart Scale (conf=100.0, gy=797)
+Speed Notepad (conf=100.0, gy=942)
+Yummy Cat Food (conf=100.0, gy=1086)
+Guts Ankle Weights (conf=100.0, gy=1230)
+Motivating Megaphone (conf=100.0, gy=1375)

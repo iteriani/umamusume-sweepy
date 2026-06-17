@@ -1,0 +1,4 @@
+Wit Manual (conf=100.0, gy=508)
+Wit Notepad (conf=100.0, gy=652)
+Master Cleat Hammer (conf=100.0, gy=796)
+Coaching Megaphone (conf=100.0, gy=941)

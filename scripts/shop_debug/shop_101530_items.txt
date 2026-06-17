@@ -1,0 +1,7 @@
+Royal Kale Juice (conf=100.0, gy=508)
+Stamina Scroll (conf=100.0, gy=652)
+Empowering Megaphone (conf=100.0, gy=797)
+Aroma Diffuser (conf=100.0, gy=940)
+Power Ankle Weights (conf=100.0, gy=1085)
+Motivating Megaphone (conf=100.0, gy=1228)
+Motivating Megaphone (conf=100.0, gy=1373)

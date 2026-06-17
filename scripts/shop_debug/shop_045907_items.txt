@@ -1,0 +1,2 @@
+Speed Notepad (conf=100.0, gy=510)
+Coaching Megaphone (conf=100.0, gy=655)

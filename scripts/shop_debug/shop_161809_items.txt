@@ -1,0 +1,2 @@
+Yummy Cat Food (conf=100.0, gy=509)
+Stamina Notepad (conf=100.0, gy=653)

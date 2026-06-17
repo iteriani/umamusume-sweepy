@@ -1,0 +1,7 @@
+Energy Drink MAX (conf=100.0, gy=510)
+Speed Scroll (conf=100.0, gy=652)
+Wit Manual (conf=100.0, gy=796)
+Power Manual (conf=100.0, gy=940)
+Yummy Cat Food (conf=100.0, gy=1084)
+Guts Ankle Weights (conf=100.0, gy=1227)
+Reporter's Binoculars (conf=100.0, gy=1371)

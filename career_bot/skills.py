@@ -520,3 +520,34 @@ class SkillBuyer:
                 base = 200 if self.skill_rarities.get(skill_id, 0) >= 2 else 160
         return max(1, int(base * (100 - min(level, 5) * 10) / 100))
 
+    def is_skill_available(self, state, skill_name):
+        target_norm = norm(skill_name)
+        matching_skill_ids = []
+        for sid, name in self.skill_names.items():
+            if norm(name) == target_norm or norm(strip_mark(name)) == target_norm:
+                matching_skill_ids.append(sid)
+        if not matching_skill_ids:
+            return False
+        data = state.get("data") or {}
+        chara = data.get("chara_info") or data.get("single_mode_chara_light") or {}
+        owned_ids = {int(item.get("skill_id") or 0) for item in chara.get("skill_array") or []}
+        for sid in matching_skill_ids:
+            if sid in owned_ids:
+                return True
+        tip_group_ids = {int(tip.get("group_id") or 0) for tip in chara.get("skill_tips_array") or []}
+        for sid in matching_skill_ids:
+            group_id = self.skill_to_group_id.get(sid)
+            if group_id and group_id in tip_group_ids:
+                return True
+        return False
+
+    def wants_skills(self, preset, skill_names):
+        priority = self._priority_context(preset)
+        blacklist = self._blacklist(preset)
+        for name in skill_names:
+            key = norm(name)
+            if key not in priority or key in blacklist:
+                return False
+        return True
+
+

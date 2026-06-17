@@ -1,0 +1,6 @@
+Guts Ankle Weights (conf=100.0, gy=510)
+Pocket Planner (conf=100.0, gy=653)
+Power Ankle Weights (conf=100.0, gy=798)
+Motivating Megaphone (conf=100.0, gy=943)
+Pretty Mirror (conf=100.0, gy=1086)
+Power Training Application (conf=100.0, gy=1231)

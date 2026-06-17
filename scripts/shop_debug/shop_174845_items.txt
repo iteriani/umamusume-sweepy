@@ -1,0 +1,7 @@
+Energy Drink MAX EX (conf=100.0, gy=509)
+Power Ankle Weights (conf=100.0, gy=654)
+Good-Luck Charm (conf=100.0, gy=797)
+Smart Scale (conf=100.0, gy=940)
+Power Ankle Weights (conf=100.0, gy=1084)
+Guts Ankle Weights (conf=100.0, gy=1228)
+Motivating Megaphone (conf=100.0, gy=1372)

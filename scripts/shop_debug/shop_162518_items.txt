@@ -1,0 +1,4 @@
+Empowering Megaphone (conf=100.0, gy=510)
+Power Ankle Weights (conf=100.0, gy=653)
+Coaching Megaphone (conf=100.0, gy=798)
+Guts Training Application (conf=100.0, gy=942)

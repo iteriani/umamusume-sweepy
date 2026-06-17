@@ -1,0 +1,4 @@
+Grilled Carrots (conf=100.0, gy=509)
+Speed Manual (conf=100.0, gy=654)
+Power Notepad (conf=100.0, gy=798)
+Motivating Megaphone (conf=100.0, gy=943)

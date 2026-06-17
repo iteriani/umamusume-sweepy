@@ -1,0 +1,8 @@
+Good-Luck Charm (conf=100.0, gy=508)
+Pocket Planner (conf=100.0, gy=652)
+Power Notepad (conf=100.0, gy=797)
+Grilled Carrots (conf=100.0, gy=939)
+Artisan Cleat Hammer (conf=100.0, gy=1084)
+Guts Ankle Weights (conf=100.0, gy=1228)
+Pretty Mirror (conf=100.0, gy=1372)
+Master Practice Guide (conf=100.0, gy=1514)

@@ -1,0 +1,7 @@
+Fluffy Pillow (conf=100.0, gy=509)
+Rich Hand Cream (conf=100.0, gy=652)
+Guts Notepad (conf=100.0, gy=797)
+Stamina Manual (conf=100.0, gy=940)
+Vita 20 (conf=100.0, gy=1083)
+Guts Ankle Weights (conf=100.0, gy=1229)
+Coaching Megaphone (conf=100.0, gy=1372)

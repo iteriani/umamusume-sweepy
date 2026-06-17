@@ -1,0 +1,8 @@
+Power Manual (conf=100.0, gy=508)
+Speed Manual (conf=100.0, gy=652)
+Master Cleat Hammer (conf=100.0, gy=796)
+Glow Sticks (conf=100.0, gy=940)
+Glow Sticks (conf=100.0, gy=1084)
+Speed Scroll (conf=100.0, gy=1228)
+Wit Scroll (conf=100.0, gy=1372)
+Wit Manual (conf=100.0, gy=1516)

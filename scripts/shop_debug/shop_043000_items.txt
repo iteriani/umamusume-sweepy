@@ -1,0 +1,6 @@
+Practice Drills DVD (conf=100.0, gy=507)
+Yummy Cat Food (conf=100.0, gy=652)
+Glow Sticks (conf=100.0, gy=796)
+Power Ankle Weights (conf=100.0, gy=940)
+Stamina Ankle Weights (conf=100.0, gy=1084)
+Pretty Mirror (conf=100.0, gy=1228)

@@ -1,0 +1,7 @@
+Aroma Diffuser (conf=100.0, gy=508)
+Fluffy Pillow (conf=100.0, gy=652)
+Energy Drink MAX (conf=100.0, gy=797)
+Guts Ankle Weights (conf=100.0, gy=941)
+Reporter's Binoculars (conf=100.0, gy=1084)
+Reporter's Binoculars (conf=100.0, gy=1228)
+Power Training Application (conf=100.0, gy=1372)

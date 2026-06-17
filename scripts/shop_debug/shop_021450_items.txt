@@ -1,0 +1,8 @@
+Energy Drink MAX (conf=100.0, gy=510)
+Speed Scroll (conf=100.0, gy=653)
+Empowering Megaphone (conf=100.0, gy=798)
+Pocket Planner (conf=100.0, gy=940)
+Power Notepad (conf=100.0, gy=1085)
+Guts Ankle Weights (conf=100.0, gy=1230)
+Pretty Mirror (conf=100.0, gy=1374)
+Master Practice Guide (conf=100.0, gy=1517)

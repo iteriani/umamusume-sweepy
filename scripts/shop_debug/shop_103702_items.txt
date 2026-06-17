@@ -1,0 +1,7 @@
+Fluffy Pillow (conf=100.0, gy=510)
+Grilled Carrots (conf=100.0, gy=653)
+Power Ankle Weights (conf=100.0, gy=798)
+Guts Ankle Weights (conf=100.0, gy=942)
+Coaching Megaphone (conf=100.0, gy=1087)
+Master Practice Guide (conf=100.0, gy=1229)
+Reset Whistle (conf=100.0, gy=1373)

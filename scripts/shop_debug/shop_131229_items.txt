@@ -1,0 +1,5 @@
+Aroma Diffuser (conf=100.0, gy=508)
+Artisan Cleat Hammer (conf=100.0, gy=652)
+Speed Ankle Weights (conf=100.0, gy=797)
+Guts Ankle Weights (conf=100.0, gy=941)
+Power Training Application (conf=100.0, gy=1084)

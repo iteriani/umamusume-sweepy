@@ -1,0 +1,8 @@
+Speed Scroll (conf=100.0, gy=509)
+Stamina Ankle Weights (conf=100.0, gy=654)
+Empowering Megaphone (conf=100.0, gy=798)
+Smart Scale (conf=100.0, gy=940)
+Aroma Diffuser (conf=100.0, gy=1084)
+Grilled Carrots (conf=100.0, gy=1228)
+Speed Ankle Weights (conf=100.0, gy=1373)
+Motivating Megaphone (conf=100.0, gy=1517)

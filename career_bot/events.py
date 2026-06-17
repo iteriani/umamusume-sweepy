@@ -20,6 +20,10 @@ class EventManager:
     def choose(self, event):
         story_id = str(event.get("story_id", ""))
         
+        # A Reasonable Diet vs. An Explosive Diet
+        if story_id == "830032002":
+            return 1
+            
         if story_id == "400004002":
             return 2
             

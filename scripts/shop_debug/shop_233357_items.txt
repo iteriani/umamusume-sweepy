@@ -1,0 +1,4 @@
+Reset Whistle (conf=100.0, gy=508)
+Stamina Manual (conf=100.0, gy=653)
+Master Cleat Hammer (conf=100.0, gy=798)
+Motivating Megaphone (conf=100.0, gy=943)

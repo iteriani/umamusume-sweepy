@@ -1,0 +1,6 @@
+Artisan Cleat Hammer (conf=100.0, gy=508)
+Empowering Megaphone (conf=100.0, gy=655)
+Good-Luck Charm (conf=100.0, gy=797)
+Speed Manual (conf=100.0, gy=941)
+Vita 20 (conf=100.0, gy=1084)
+Master Practice Guide (conf=100.0, gy=1228)

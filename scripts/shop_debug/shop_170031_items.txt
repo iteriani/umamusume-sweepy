@@ -1,0 +1,6 @@
+Speed Manual (conf=100.0, gy=510)
+Speed Manual (conf=100.0, gy=653)
+Glow Sticks (conf=100.0, gy=797)
+Master Cleat Hammer (conf=100.0, gy=941)
+Empowering Megaphone (conf=100.0, gy=1087)
+Energy Drink MAX EX (conf=100.0, gy=1230)

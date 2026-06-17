@@ -1,0 +1,7 @@
+Energy Drink MAX (conf=100.0, gy=509)
+Rich Hand Cream (conf=100.0, gy=652)
+Yummy Cat Food (conf=100.0, gy=797)
+Grilled Carrots (conf=100.0, gy=940)
+Speed Ankle Weights (conf=100.0, gy=1086)
+Motivating Megaphone (conf=100.0, gy=1230)
+Pretty Mirror (conf=100.0, gy=1374)

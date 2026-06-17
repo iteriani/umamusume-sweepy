@@ -1,0 +1,4 @@
+Guts Manual (conf=100.0, gy=509)
+Power Notepad (conf=100.0, gy=653)
+Artisan Cleat Hammer (conf=100.0, gy=796)
+Coaching Megaphone (conf=100.0, gy=941)

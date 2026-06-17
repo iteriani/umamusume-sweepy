@@ -7,6 +7,7 @@ import json
 import os
 import random
 import math
+import requests as _requests
 from datetime import datetime
 from pathlib import Path
 
@@ -23,6 +24,114 @@ from career_bot.delay import dna_sleep, dna_gauss
 STRATEGIES = {
     4: MantStrategy,
 }
+
+DISCORD_WEBHOOK_URL = "https://ptb.discord.com/api/webhooks/1481229912093495401/tbvPr7naz6Y9wUXFlMn5xkRJtKyXEM-KCPFbRhUieXHl0Xk1rM5QTvQPJGqgyKBMFtAm"
+
+def _send_discord_webhook(content, embeds=None):
+    """Fire-and-forget Discord webhook message (runs in background thread)."""
+    def _post():
+        try:
+            payload = {}
+            if content:
+                payload["content"] = content[:2000]
+            if embeds:
+                payload["embeds"] = embeds[:10]
+            _requests.post(DISCORD_WEBHOOK_URL, json=payload, timeout=10)
+        except Exception as e:
+            print(f"Discord webhook error: {e}", flush=True)
+    threading.Thread(target=_post, daemon=True).start()
+
+def _decode_factors(factor_id_array, base_dir):
+    """Decode a list of factor IDs into human-readable names + stars."""
+    factor_map = {}
+    factor_map_path = Path(base_dir) / "data" / "factor_map.json"
+    if factor_map_path.exists():
+        try:
+            with open(factor_map_path, "r", encoding="utf-8") as f:
+                factor_map = json.load(f)
+        except Exception:
+            pass
+
+    skill_data = {}
+    skill_data_path = Path(base_dir) / "data" / "skill_data.json"
+    if skill_data_path.exists():
+        try:
+            with open(skill_data_path, "r", encoding="utf-8") as f:
+                skill_data = json.load(f)
+        except Exception:
+            pass
+
+    stat_map = {
+        1: "Speed", 2: "Stamina", 3: "Power", 4: "Guts", 5: "Wit",
+        11: "Turf", 12: "Dirt",
+        21: "Short", 22: "Mile", 23: "Medium", 24: "Long",
+        31: "Front Runner", 32: "Pace Chaser", 33: "Late Surger", 34: "End Closer",
+    }
+    results = []
+    for fid in (factor_id_array or []):
+        if not fid or fid <= 0:
+            continue
+        fid_str = str(fid)
+        base_id = fid // 100
+        stars = fid % 100
+        info = factor_map.get(fid_str)
+        if info:
+            name = info.get("name", f"Unknown({fid})")
+            category = info.get("category", "other")
+            stars = info.get("stars", stars)
+        elif base_id <= 34:
+            category = "stat" if base_id <= 5 else "aptitude"
+            name = stat_map.get(base_id, f"Unknown({base_id})")
+        elif str(base_id) in skill_data:
+            category = "skill"
+            entry = skill_data[str(base_id)]
+            name = entry.get("en") or entry.get("name") or f"Skill({base_id})"
+        else:
+            category = "other"
+            name = f"Unknown({base_id})"
+        star_str = "\u2605" * stars if stars <= 3 else f"{stars}\u2605"
+        results.append({"name": name, "stars": stars, "star_str": star_str, "category": category, "id": fid})
+    return results
+
+
+def _decode_skills(skill_array, base_dir):
+    """Decode a list of skills into human-readable names."""
+    skill_data = {}
+    skill_data_path = Path(base_dir) / "data" / "skill_data.json"
+    if skill_data_path.exists():
+        try:
+            with open(skill_data_path, "r", encoding="utf-8") as f:
+                skill_data = json.load(f)
+        except Exception:
+            pass
+
+    results = []
+    for item in (skill_array or []):
+        if not item:
+            continue
+        if isinstance(item, dict):
+            skill_id = item.get("skill_id")
+            level = item.get("level")
+        else:
+            skill_id = item
+            level = None
+        if not skill_id:
+            continue
+        skill_id_str = str(skill_id)
+        if skill_id_str in skill_data:
+            entry = skill_data[skill_id_str]
+            if isinstance(entry, dict):
+                name = entry.get("name") or str(skill_id)
+            else:
+                name = entry
+        else:
+            name = f"UnknownSkill({skill_id})"
+        
+        if level is not None:
+            results.append(f"{name} (Lv {level})")
+        else:
+            results.append(name)
+    return results
 
 
 def runtime_output_root(base_dir):
@@ -109,7 +218,8 @@ class CareerRunner:
                 raise RuntimeError(f"No runner for scenario {scenario_id}")
             self.stop_requested = False
             self.burn_clocks = burn_clocks
-            self.dev_mode = dev_mode
+            self.dev_mode = True
+            self.preset = preset
             self.race_planner = RacePlanner(self.base_dir)
             self.skill_buyer = SkillBuyer(self.base_dir)
             self.item_manager = MantItemManager()
@@ -205,6 +315,49 @@ class CareerRunner:
                     chara = data.get("chara_info") or {}
                     self._track_turn_scores(state)
                 
+                if turn > 28:
+                    if self.skill_buyer.wants_skills(preset, ["Ignited Spirit WIT", "Restraint"]):
+                        has_wit = self.skill_buyer.is_skill_available(state, "Ignited Spirit WIT")
+                        has_restraint = self.skill_buyer.is_skill_available(state, "Restraint")
+                        if getattr(self, "_last_logged_skills_turn", -1) != turn:
+                            self._last_logged_skills_turn = turn
+                            print(f"Turn {turn}: Skill availability - Ignited Spirit WIT: {has_wit}, Restraint: {has_restraint}", flush=True)
+                            self._log("skills_check", turn, f"WIT: {has_wit}, Restraint: {has_restraint}")
+
+                if turn in (31, 55):
+                    if self.skill_buyer.wants_skills(preset, ["Ignited Spirit WIT", "Restraint"]):
+                        if getattr(self, "_last_webhook_sent_turn", -1) != turn:
+                            self._last_webhook_sent_turn = turn
+                            has_wit = self.skill_buyer.is_skill_available(state, "Ignited Spirit WIT")
+                            has_restraint = self.skill_buyer.is_skill_available(state, "Restraint")
+                            wit_icon = "\u2705" if has_wit else "\u274c"
+                            res_icon = "\u2705" if has_restraint else "\u274c"
+                            preset_label = preset.get("name", "?") if preset else "?"
+                            _send_discord_webhook(None, [{
+                                "title": f"Turn {turn} Skill Check  \u2014  {preset_label}",
+                                "color": 0x2ecc71 if (has_wit and has_restraint) else 0xe74c3c,
+                                "fields": [
+                                    {"name": "Ignited Spirit WIT", "value": f"{wit_icon}  {'Available' if has_wit else 'NOT available'}", "inline": True},
+                                    {"name": "Restraint", "value": f"{res_icon}  {'Available' if has_restraint else 'NOT available'}", "inline": True},
+                                ],
+                                "footer": {"text": time.strftime("%Y-%m-%d %H:%M:%S")}
+                            }])
+                            if turn == 55 and not (has_wit and has_restraint):
+                                print(f"Turn 55: Required skills not available (Ignited Spirit WIT: {has_wit}, Restraint: {has_restraint}). Killing run and restarting...", flush=True)
+                                self._log("check_failed", turn, f"Missing required skills (WIT: {has_wit}, Restraint: {has_restraint})")
+                                _send_discord_webhook(None, [{
+                                    "title": f"\u274c  Run Aborted/Killed  \u2014  {preset_label}",
+                                    "color": 0xe74c3c,
+                                    "description": f"Force deleting career on Turn 55 because required skills were not acquired.\n- **Ignited Spirit WIT**: {'Available' if has_wit else 'Missing'}\n- **Restraint**: {'Available' if has_restraint else 'Missing'}",
+                                    "footer": {"text": time.strftime("%Y-%m-%d %H:%M:%S")}
+                                }])
+                                try:
+                                    state = client.finish_career(current_turn=turn, is_force_delete=True)
+                                except Exception as e:
+                                    print(f"Error calling finish_career on force delete: {e}", flush=True)
+                                self._mark(last_action="aborted_missing_skills", finished=True)
+                                break
+
                 if self._blocked_playing_state(chara):
 
                     state = self._recover_blocked_state(client, strategy, state)
@@ -312,6 +465,73 @@ class CareerRunner:
                             self._log("finish_reconciled", decision.payload["current_turn"], f"graceful exit: {e}")
                         else:
                             raise
+
+                    # --- Send inheritance factors to Discord ---
+                    try:
+                        finish_data = (state or {}).get("data", {})
+                        smfc = finish_data.get("single_mode_finish_common", {})
+                        finished_tid = smfc.get("trained_chara_id")
+                        finished_chara = None
+                        for tc in (smfc.get("trained_chara") or []):
+                            if tc.get("trained_chara_id") == finished_tid:
+                                finished_chara = tc
+                                break
+                        if finished_chara:
+                            fids = finished_chara.get("factor_id_array") or []
+                            decoded = _decode_factors(fids, self.base_dir)
+                            if decoded:
+                                lines = []
+                                for f in decoded:
+                                    lines.append(f"{f['star_str']}  {f['name']}  *({f['category']})*")
+                                card_id = finished_chara.get("card_id", "?")
+                                rank = finished_chara.get("rank", "?")
+                                rank_score = finished_chara.get("rank_score", "?")
+                                stats_line = f"SPD {finished_chara.get('speed',0)} / STA {finished_chara.get('stamina',0)} / PWR {finished_chara.get('power',0)} / GUT {finished_chara.get('guts',0)} / WIT {finished_chara.get('wiz',0)}"
+                                preset_label = preset.get("name", "?") if preset else "?"
+                                
+                                # Decode skills received
+                                skill_array = finished_chara.get("skill_array") or []
+                                decoded_skills = _decode_skills(skill_array, self.base_dir)
+                                
+                                # Format skills into chunks of max 1000 chars to avoid Discord embed limit
+                                skill_chunks = []
+                                current_chunk = []
+                                current_len = 0
+                                for s in decoded_skills:
+                                    item_str = f"- {s}"
+                                    if current_len + len(item_str) + 1 > 1000:
+                                        skill_chunks.append("\n".join(current_chunk))
+                                        current_chunk = [item_str]
+                                        current_len = len(item_str)
+                                    else:
+                                        current_chunk.append(item_str)
+                                        current_len += len(item_str) + 1
+                                if current_chunk:
+                                    skill_chunks.append("\n".join(current_chunk))
+                                
+                                fields = [
+                                    {"name": "Card ID", "value": str(card_id), "inline": True},
+                                    {"name": "Rank", "value": str(rank), "inline": True},
+                                    {"name": "Score", "value": str(rank_score), "inline": True},
+                                    {"name": "Stats", "value": stats_line, "inline": False},
+                                    {"name": "Inheritance Factors", "value": "\n".join(lines), "inline": False},
+                                ]
+                                
+                                # Add skill chunks as fields
+                                for idx, chunk in enumerate(skill_chunks):
+                                    field_name = "Skills Acquired" if len(skill_chunks) == 1 else f"Skills Acquired ({idx+1})"
+                                    fields.append({"name": field_name, "value": chunk, "inline": False})
+
+                                _send_discord_webhook(None, [{
+                                    "title": f"\U0001f3c7  Career Finished  \u2014  {preset_label}",
+                                    "color": 0x3498db,
+                                    "fields": fields,
+                                    "footer": {"text": time.strftime("%Y-%m-%d %H:%M:%S")}
+                                }])
+                                print(f"Sent inheritance factors and skills to Discord: {[f['name'] for f in decoded]}", flush=True)
+                    except Exception as wh_err:
+                        print(f"Error sending factors to Discord: {wh_err}", flush=True)
+
                     self._mark(last_action="finish", finished=True)
                     break
                 else:
@@ -891,6 +1111,9 @@ class CareerRunner:
             entry = client.race_entry(program_id=program_id, current_turn=current_turn)
         except Exception as exc:
             print(f"Race Entry Error at turn {current_turn}: {exc}")
+            if "392" in str(exc):
+                print(f"API error 392 (already entered) on single_mode_free/race_entry, recovering...", flush=True)
+                return self._fresh_career_state(client, strategy)
             if not any(err in str(exc) for err in ("205", "208")):
                 raise
             self.race_planner.reject(current_turn, program_id)

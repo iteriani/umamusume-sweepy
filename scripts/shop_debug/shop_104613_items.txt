@@ -1,0 +1,7 @@
+Wit Manual (conf=100.0, gy=509)
+Speed Notepad (conf=100.0, gy=654)
+Grilled Carrots (conf=100.0, gy=797)
+Plain Cupcake (conf=100.0, gy=942)
+Artisan Cleat Hammer (conf=100.0, gy=1085)
+Power Ankle Weights (conf=100.0, gy=1230)
+Coaching Megaphone (conf=100.0, gy=1374)

@@ -675,7 +675,7 @@ class RunCareerRequest(BaseModel):
     preset_name: str = ""
     max_steps: int = 2500
     burn_clocks: bool = False
-    dev_mode: bool = False
+    dev_mode: bool = True
 
 class SaveRacesRequest(BaseModel):
     preset_name: str
@@ -781,8 +781,10 @@ def start_career_from_request(req):
     if selection_error:
         return {"success": False, "detail": selection_error}
 
+    # Step 1: load/index for fresh tp_info, item_list, current_money
+    # (read_info doesn't return item_list, so values would be stale)
     try:
-        res = active_client.read_info()
+        res = active_client.call('load/index', {'adid': ''})
         data = res.get('data', {})
         active_client.refresh_cached_account_state(data)
         update_start_state(data)
@@ -798,6 +800,7 @@ def start_career_from_request(req):
     if 'current_money' not in active_start_state:
         return {"success": False, "detail": "Missing live item state; login again before starting career"}
 
+    # Step 2: TP recovery if needed
     tp_info = active_start_state['tp_info']
     current_tp = int(tp_info.get('current_tp') or 0)
     if req.use_tp and current_tp < req.use_tp:
@@ -821,15 +824,34 @@ def start_career_from_request(req):
 
     if req.use_tp and current_tp < req.use_tp:
         return {"success": False, "detail": f"Not enough TP: {current_tp}/{req.use_tp}"}
-    current_money = active_start_state['current_money']
-    succession_rank_point = selected_succession_rank_point(req)
 
+    # Step 3: Refresh again after TP recovery (recovery changes server state)
     try:
-        active_client.pre_single_mode([req.friend_viewer_id] if req.friend_viewer_id else [])
+        res = active_client.call('load/index', {'adid': ''})
+        data = res.get('data', {})
+        active_client.refresh_cached_account_state(data)
+        update_start_state(data)
+    except Exception:
+        pass
+
+    tp_info = active_start_state['tp_info']
+    current_money = active_start_state['current_money']
+
+    # Step 4: pre_single_mode MUST be the last call before start
+    succession_rank_point = 0  # Server accepts 0; computed values caused error 102
+    try:
+        pre_sm_res = active_client.pre_single_mode([req.friend_viewer_id] if req.friend_viewer_id else [])
+        pre_sm_data = pre_sm_res.get('data', {})
+        # Capture authoritative srp from pre_single_mode if available
+        if 'current_succession_rank_point' in pre_sm_data:
+            succession_rank_point = int(pre_sm_data['current_succession_rank_point'])
         dna_sleep(0.5, 1.5)
     except Exception:
         pass
 
+    print(f"[start_career] tp={tp_info.get('current_tp')}/{tp_info.get('max_tp')} money={current_money} srp={succession_rank_point}", flush=True)
+
+    # Step 5: Start career with fresh values
     result = active_client.start_career(
         card_id=req.card_id,
         support_card_ids=req.support_card_ids,
@@ -1198,6 +1220,7 @@ def manage_career_loop(req, preset, initial_result):
 @app.post("/api/career/run")
 async def run_career(req: RunCareerRequest):
     global active_account, backend_loop_thread
+    req.dev_mode = True
     if career_runner.snapshot().get("running") or (backend_loop_thread and backend_loop_thread.is_alive()):
         return {"success": False, "detail": "Career runner loop already active"}
     preset_name = req.preset_name or "xguri parent"

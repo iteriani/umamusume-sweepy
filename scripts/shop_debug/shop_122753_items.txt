@@ -1,0 +1,5 @@
+Grilled Carrots (conf=100.0, gy=509)
+Vita 20 (conf=100.0, gy=652)
+Power Ankle Weights (conf=100.0, gy=797)
+Power Ankle Weights (conf=100.0, gy=942)
+Motivating Megaphone (conf=100.0, gy=1087)

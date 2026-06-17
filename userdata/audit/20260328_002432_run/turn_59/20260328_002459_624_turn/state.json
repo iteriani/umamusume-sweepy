@@ -1,0 +1,352 @@
+{
+  "type": "turn_decision",
+  "turn_operation": {
+    "turn_operation_type": 5,
+    "turn_operation_type_replace": 0,
+    "training_type": 0,
+    "race_id": 2287
+  },
+  "turn_info": {
+    "date": 59,
+    "parse_train_info_finish": true,
+    "training_info_list": [
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": 0,
+        "support_card_info_list": [
+          {
+            "name": "support_card",
+            "card_type": 10,
+            "favor": 4,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              642,
+              245
+            ]
+          },
+          {
+            "name": "support_card",
+            "card_type": 1,
+            "favor": 3,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              610,
+              328
+            ]
+          },
+          {
+            "name": "support_card",
+            "card_type": 2,
+            "favor": 0,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              610,
+              448
+            ]
+          },
+          {
+            "name": "support_card",
+            "card_type": 0,
+            "favor": 0,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              642,
+              605
+            ]
+          },
+          {
+            "name": "support_card",
+            "card_type": 0,
+            "favor": 0,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              642,
+              725
+            ]
+          }
+        ],
+        "relevant_count": 1,
+        "has_hint": true,
+        "stat_results": {
+          "speed": 19,
+          "power": 12,
+          "sp": 4
+        },
+        "energy_change": -38.94523326572008,
+        "detected_characters": [
+          [
+            "President Akikawa",
+            1.1381155805587768,
+            false
+          ],
+          [
+            "Kitasan Black",
+            1.1054889135360717,
+            false
+          ],
+          [
+            "Super Creek",
+            1.1734982361793518,
+            true
+          ]
+        ]
+      },
+      {
+        "speed_incr": 1,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": 0,
+        "support_card_info_list": [
+          {
+            "name": "support_card",
+            "card_type": 1,
+            "favor": 1,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              610,
+              208
+            ]
+          },
+          {
+            "name": "support_card",
+            "card_type": 0,
+            "favor": 0,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              642,
+              365
+            ]
+          },
+          {
+            "name": "support_card",
+            "card_type": 0,
+            "favor": 0,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              642,
+              485
+            ]
+          },
+          {
+            "name": "support_card",
+            "card_type": 0,
+            "favor": 0,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              642,
+              605
+            ]
+          },
+          {
+            "name": "support_card",
+            "card_type": 0,
+            "favor": 0,
+            "has_event": false,
+            "can_incr_special_training": false,
+            "spirit_explosion": false,
+            "center": [
+              642,
+              725
+            ]
+          }
+        ],
+        "relevant_count": 0,
+        "has_hint": false,
+        "stat_results": {
+          "stamina": 16,
+          "guts": 5,
+          "sp": 2
+        },
+        "energy_change": -36.511156186612574,
+        "detected_characters": [
+          [
+            "Matikanefukukitaru",
+            1.0515496845245362,
+            false
+          ]
+        ]
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": 0,
+        "support_card_info_list": [],
+        "relevant_count": 0,
+        "has_hint": false,
+        "stat_results": {
+          "power": 7,
+          "stamina": 5,
+          "sp": 2
+        },
+        "energy_change": -38.74239350912779,
+        "detected_characters": []
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": 0,
+        "support_card_info_list": [],
+        "relevant_count": 0,
+        "has_hint": false,
+        "stat_results": {
+          "speed": 3,
+          "guts": 7,
+          "power": 3,
+          "sp": 2
+        },
+        "energy_change": -40.16227180527384,
+        "detected_characters": []
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": 0,
+        "support_card_info_list": [],
+        "relevant_count": 0,
+        "has_hint": true,
+        "stat_results": {
+          "speed": 4,
+          "wits": 20,
+          "sp": 6
+        },
+        "energy_change": 33.46855983772819,
+        "detected_characters": [
+          [
+            "Nice Nature",
+            1.1078817257881164,
+            false
+          ],
+          [
+            "Fine Motion",
+            1.1270609669685363,
+            true
+          ]
+        ]
+      }
+    ],
+    "parse_main_menu_finish": true,
+    "uma_attribute": {
+      "speed": 466,
+      "stamina": 576,
+      "power": 510,
+      "will": 363,
+      "intelligence": 460,
+      "skill_point": 464
+    },
+    "remain_stamina": -1,
+    "motivation_level": 0,
+    "medic_room_available": false,
+    "race_available": "True",
+    "turn_operation": {
+      "turn_operation_type": 5,
+      "turn_operation_type_replace": 0,
+      "training_type": 0,
+      "race_id": 2287
+    },
+    "turn_info_logged": true,
+    "turn_learn_skill_done": false,
+    "aoharu_race_index": 0,
+    "mant_cupcake_checked": true,
+    "mant_coins_read": true,
+    "mant_rival_checked": true,
+    "base_energy": 48.073022312373226,
+    "cached_energy": 47.05882352941176,
+    "cached_computed_scores": [
+      0.23632860040567952,
+      0.11093306288032456,
+      -0.10245436105476671,
+      -0.10097363083164304,
+      0.5776356997971602
+    ],
+    "cached_original_scores": [
+      0.23632860040567952,
+      0.11093306288032456,
+      -0.10245436105476671,
+      -0.10097363083164304,
+      0.5608113590263691
+    ],
+    "cached_stat_only_score": 0.33,
+    "cached_training_type": 5,
+    "race_search_started_at": 1774682699.6239839,
+    "race_search_id": 2287
+  },
+  "mant_coins": 40,
+  "mant_afflictions": [],
+  "mant_owned_items": [
+    [
+      "Berry Sweet Cupcake",
+      1
+    ],
+    [
+      "Coaching Megaphone",
+      1
+    ],
+    [
+      "Guts Ankle Weights",
+      1
+    ],
+    [
+      "Master Cleat Hammer",
+      3
+    ],
+    [
+      "Motivating Megaphone",
+      4
+    ],
+    [
+      "Plain Cupcake",
+      1
+    ],
+    [
+      "Reset Whistle",
+      4
+    ],
+    [
+      "Rich Hand Cream",
+      1
+    ],
+    [
+      "Speed Ankle Weights",
+      1
+    ]
+  ],
+  "mant_shop_items": []
+}

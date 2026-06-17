@@ -819,7 +819,13 @@ class UmaClient:
             'use_tp': use_tp,
             'current_succession_rank_point': succession_rank_point
         }
-        return self.call('single_mode_free/start', start_payload)
+        try:
+            return self.call('single_mode_free/start', start_payload)
+        except Exception as e:
+            if "102" in str(e):
+                print("Career already active on server (102). Loading existing session instead.")
+                return self.call('single_mode_free/load', {})
+            raise
 
     def exec_command(self, command_type, command_id, current_turn, current_vital, command_group_id=0, select_id=0):
         return self.call('single_mode_free/exec_command', {

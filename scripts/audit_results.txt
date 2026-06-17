@@ -1,0 +1,18 @@
+Total Turn Decisions Logged: 67
+Races Run: 31 (Races at <20 energy: 0)
+Trainings: 35
+Rests Taken: 1
+------------------------------
+Top 10 Shop Items Bought:
+  Motivating Megaphone: 9
+  Power Manual: 8
+  Speed Manual: 6
+  Vita 20: 6
+  Wit Scroll: 4
+  Plain Cupcake: 4
+  Coaching Megaphone: 4
+  Guts Manual: 4
+  Stamina Manual: 3
+  Guts Scroll: 3
+------------------------------
+Top Items Used during turns:

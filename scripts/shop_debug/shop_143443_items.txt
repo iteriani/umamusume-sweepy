@@ -1,0 +1,6 @@
+Yummy Cat Food (conf=100.0, gy=509)
+Vita 20 (conf=100.0, gy=652)
+Vita 20 (conf=100.0, gy=797)
+Speed Notepad (conf=100.0, gy=942)
+Artisan Cleat Hammer (conf=100.0, gy=1086)
+Coaching Megaphone (conf=100.0, gy=1231)

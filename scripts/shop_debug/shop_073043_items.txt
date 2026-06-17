@@ -1,0 +1,7 @@
+Reset Whistle (conf=100.0, gy=509)
+Wit Manual (conf=100.0, gy=652)
+Artisan Cleat Hammer (conf=100.0, gy=797)
+Energy Drink MAX EX (conf=100.0, gy=941)
+Stamina Scroll (conf=100.0, gy=1085)
+Stamina Scroll (conf=100.0, gy=1229)
+Power Ankle Weights (conf=100.0, gy=1373)

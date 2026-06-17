@@ -1,0 +1,5 @@
+Vita 40 (conf=100.0, gy=508)
+Speed Manual (conf=100.0, gy=652)
+Wit Manual (conf=100.0, gy=796)
+Artisan Cleat Hammer (conf=100.0, gy=940)
+Motivating Megaphone (conf=100.0, gy=1084)

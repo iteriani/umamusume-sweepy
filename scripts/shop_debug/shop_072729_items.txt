@@ -1,0 +1,5 @@
+Guts Ankle Weights (conf=100.0, gy=510)
+Speed Manual (conf=100.0, gy=653)
+Pocket Planner (conf=100.0, gy=796)
+Guts Ankle Weights (conf=100.0, gy=940)
+Master Practice Guide (conf=100.0, gy=1083)

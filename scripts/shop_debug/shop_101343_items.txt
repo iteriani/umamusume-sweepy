@@ -1,0 +1,3 @@
+Speed Ankle Weights (conf=100.0, gy=618)
+Stamina Ankle Weights (conf=100.0, gy=754)
+Master Cleat Hammer (conf=100.0, gy=889)

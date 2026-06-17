@@ -1,0 +1,2 @@
+Power Notepad (conf=100.0, gy=509)
+Master Cleat Hammer (conf=100.0, gy=652)

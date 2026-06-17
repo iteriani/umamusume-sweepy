@@ -1,0 +1,6 @@
+Guts Scroll (conf=100.0, gy=508)
+Power Manual (conf=100.0, gy=652)
+Artisan Cleat Hammer (conf=100.0, gy=796)
+Glow Sticks (conf=100.0, gy=939)
+Pretty Mirror (conf=100.0, gy=1084)
+Power Training Application (conf=100.0, gy=1228)

@@ -1,0 +1,6 @@
+Reset Whistle (conf=100.0, gy=509)
+Stamina Manual (conf=100.0, gy=652)
+Miracle Cure (conf=100.0, gy=796)
+Stamina Ankle Weights (conf=100.0, gy=941)
+Guts Ankle Weights (conf=100.0, gy=1085)
+Pretty Mirror (conf=100.0, gy=1230)

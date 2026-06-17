@@ -1,0 +1,6 @@
+Stamina Manual (conf=100.0, gy=509)
+Power Manual (conf=100.0, gy=652)
+Aroma Diffuser (conf=100.0, gy=796)
+Speed Ankle Weights (conf=100.0, gy=941)
+Power Ankle Weights (conf=100.0, gy=1085)
+Power Training Application (conf=100.0, gy=1229)

@@ -1,0 +1,6 @@
+Grilled Carrots (conf=100.0, gy=510)
+Yummy Cat Food (conf=100.0, gy=654)
+Speed Manual (conf=100.0, gy=798)
+Stamina Manual (conf=100.0, gy=942)
+Master Cleat Hammer (conf=100.0, gy=1087)
+Motivating Megaphone (conf=100.0, gy=1233)

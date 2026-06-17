@@ -1,0 +1,8 @@
+Miracle Cure (conf=100.0, gy=509)
+Grilled Carrots (conf=100.0, gy=652)
+Power Ankle Weights (conf=100.0, gy=798)
+Stamina Ankle Weights (conf=100.0, gy=941)
+Motivating Megaphone (conf=100.0, gy=1086)
+Motivating Megaphone (conf=100.0, gy=1228)
+Pretty Mirror (conf=100.0, gy=1371)
+Wit Training Application (conf=100.0, gy=1514)

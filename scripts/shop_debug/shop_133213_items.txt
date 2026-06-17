@@ -1,0 +1,4 @@
+Vita 20 (conf=100.0, gy=508)
+Speed Manual (conf=100.0, gy=652)
+Vita 20 (conf=100.0, gy=796)
+Coaching Megaphone (conf=100.0, gy=941)

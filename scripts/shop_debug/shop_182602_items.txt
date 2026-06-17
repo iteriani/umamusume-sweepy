@@ -1,0 +1,7 @@
+Pocket Planner (conf=100.0, gy=508)
+Vita 20 (conf=100.0, gy=653)
+Stamina Ankle Weights (conf=100.0, gy=799)
+Stamina Ankle Weights (conf=100.0, gy=943)
+Motivating Megaphone (conf=100.0, gy=1088)
+Reporter's Binoculars (conf=100.0, gy=1232)
+Stamina Training Application (conf=100.0, gy=1378)

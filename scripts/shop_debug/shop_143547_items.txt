@@ -1,0 +1,3 @@
+Yummy Cat Food (conf=100.0, gy=509)
+Vita 20 (conf=100.0, gy=652)
+Speed Notepad (conf=100.0, gy=798)

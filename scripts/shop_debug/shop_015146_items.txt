@@ -1,0 +1,5 @@
+Energy Drink MAX (conf=100.0, gy=509)
+Grilled Carrots (conf=100.0, gy=652)
+Speed Ankle Weights (conf=100.0, gy=798)
+Motivating Megaphone (conf=100.0, gy=943)
+Pretty Mirror (conf=100.0, gy=1087)

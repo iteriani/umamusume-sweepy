@@ -1,0 +1,4 @@
+Miracle Cure (conf=100.0, gy=509)
+Guts Ankle Weights (conf=100.0, gy=653)
+Power Ankle Weights (conf=100.0, gy=797)
+Guts Training Application (conf=100.0, gy=942)

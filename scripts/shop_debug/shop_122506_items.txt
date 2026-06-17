@@ -1,0 +1,4 @@
+Rich Hand Cream (conf=100.0, gy=508)
+Guts Ankle Weights (conf=100.0, gy=654)
+Motivating Megaphone (conf=100.0, gy=798)
+Wit Training Application (conf=100.0, gy=942)

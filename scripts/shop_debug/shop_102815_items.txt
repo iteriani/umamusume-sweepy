@@ -1,0 +1,7 @@
+Wit Manual (conf=100.0, gy=509)
+Reset Whistle (conf=100.0, gy=652)
+Vita 20 (conf=100.0, gy=796)
+Artisan Cleat Hammer (conf=100.0, gy=940)
+Glow Sticks (conf=100.0, gy=1084)
+Glow Sticks (conf=100.0, gy=1228)
+Glow Sticks (conf=100.0, gy=1372)

@@ -1,0 +1,8 @@
+Fluffy Pillow (conf=100.0, gy=508)
+Stamina Manual (conf=100.0, gy=652)
+Vita 20 (conf=100.0, gy=797)
+Grilled Carrots (conf=100.0, gy=941)
+Speed Ankle Weights (conf=100.0, gy=1087)
+Speed Ankle Weights (conf=100.0, gy=1231)
+Coaching Megaphone (conf=100.0, gy=1376)
+Wit Training Application (conf=100.0, gy=1520)

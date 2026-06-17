@@ -1,0 +1,2 @@
+Pocket Planner (conf=100.0, gy=508)
+Motivating Megaphone (conf=100.0, gy=654)

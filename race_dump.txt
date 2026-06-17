@@ -1,0 +1,188 @@
+T= 14 ID= 2004  G3 Hakodate Junior Stakes
+T= 16 ID= 2009  G3 Niigata Junior Stakes
+T= 17 ID= 2011  G3 Kokura Junior Stakes
+T= 17 ID= 2013  G3 Sapporo Junior Stakes
+T= 19 ID= 2022  G3 Saudi Arabia Royal Cup
+T= 20 ID= 2024  G3 Artemis Stakes
+T= 21 ID= 2028  G2 Daily Hai Junior Stakes
+T= 21 ID= 2029  G3 Fantasy Stakes
+T= 21 ID= 2032  G2 Keio Hai Junior Stakes
+T= 22 ID= 2041  G3 Kyoto Junior Stakes
+T= 22 ID= 2045  G3 Tokyo Sports Hai Junior Stakes
+T= 23 ID= 2046  G1 Asahi Hai Futurity Stakes
+T= 23 ID= 2048  G1 Hanshin Juvenile Fillies
+T= 24 ID= 2056  G1 Hopeful Stakes
+T= 25 ID= 2058  G3 Fairy Stakes
+T= 25 ID= 2060  G3 Keisei Hai
+T= 25 ID= 2062  G3 Shinzan Kinen
+T= 27 ID= 2066  G3 Kisaragi Sho
+T= 27 ID= 2067  G3 Kyodo News Hai
+T= 27 ID= 2068  G3 Queen Cup
+T= 29 ID= 2073  G2 Fillies' Revue
+T= 29 ID= 2075  G2 Tulip Sho
+T= 29 ID= 2076  G2 Yayoi Sho
+T= 30 ID= 2077  G3 Falcon Stakes
+T= 30 ID= 2078  G3 Flower Cup
+T= 30 ID= 2079  G3 Mainichi Hai
+T= 30 ID= 2080  G2 Spring Stakes
+T= 31 ID= 2082  G3 Arlington Cup
+T= 31 ID= 2084  G2 New Zealand Trophy
+T= 31 ID= 2085  G1 Oka Sho
+T= 31 ID= 2086  G1 Satsuki Sho
+T= 32 ID= 2088  G2 Aoba Sho
+T= 32 ID= 2089  G2 Flora Stakes
+T= 33 ID= 2093  G2 Kyoto Shimbun Hai
+T= 33 ID= 2094  G1 NHK Mile Cup
+T= 34 ID= 2097  G3 Aoi Stakes
+T= 34 ID= 2099  G1 Japanese Oaks
+T= 34 ID= 2101  G1 Tokyo Yushun (Japanese Derby)
+T= 35 ID= 2102  G3 Epsom Cup
+T= 35 ID= 2103  G3 Mermaid Stakes
+T= 35 ID= 2104  G3 Naruo Kinen
+T= 35 ID= 2107  G1 Yasuda Kinen
+T= 36 ID= 2109  G3 Hakodate Sprint Stakes
+T= 36 ID= 2113  G1 Takarazuka Kinen
+T= 36 ID= 2114  G3 Unicorn Stakes
+T= 37 ID= 2116  G3 CBC Sho
+T= 37 ID= 2117  G3 Hakodate Kinen
+T= 37 ID= 2118  G1 Japan Dirt Derby
+T= 37 ID= 2121  G3 Procyon Stakes
+T= 37 ID= 2122  G3 Radio Nikkei Sho
+T= 37 ID= 2123  G3 Tanabata Sho
+T= 38 ID= 2125  G3 Chukyo Kinen
+T= 38 ID= 2127  G3 Ibis Summer Dash
+T= 38 ID= 2128  G3 Queen Stakes
+T= 39 ID= 2130  G3 Elm Stakes
+T= 39 ID= 2132  G3 Kokura Kinen
+T= 39 ID= 2133  G3 Leopard Stakes
+T= 39 ID= 2135  G3 Sekiya Kinen
+T= 40 ID= 2138  G3 Keeneland Cup
+T= 40 ID= 2139  G3 Kitakyushu Kinen
+T= 40 ID= 2142  G2 Sapporo Kinen
+T= 41 ID= 2144  G2 Centaur Stakes
+T= 41 ID= 2146  G3 Keisei Hai Autumn Handicap
+T= 41 ID= 2147  G3 Niigata Kinen
+T= 41 ID= 2148  G2 Prix Niel
+T= 41 ID= 2150  G2 Rose Stakes
+T= 41 ID= 2151  G3 Shion Stakes
+T= 42 ID= 2153  G2 All Comers
+T= 42 ID= 2154  G2 Kobe Shimbun Hai
+T= 42 ID= 2157  G3 Sirius Stakes
+T= 42 ID= 2158  G1 Sprinters Stakes
+T= 42 ID= 2159  G2 St. Lite Kinen
+T= 43 ID= 2160  G2 Fuchu Umamusume Stakes
+T= 43 ID= 2162  G2 Kyoto Daishoten
+T= 43 ID= 2163  G2 Mainichi Okan
+T= 44 ID= 2170  G2 Fuji Stakes
+T= 44 ID= 2171  G1 Kikuka Sho
+T= 44 ID= 2174  G1 Shuka Sho
+T= 44 ID= 2175  G2 Swan Stakes
+T= 44 ID= 2176  G1 Tenno Sho (Autumn)
+T= 45 ID= 2177  G2 Copa Republica Argentina
+T= 45 ID= 2178  G3 Fukushima Kinen
+T= 45 ID= 2179  G1 JBC Classic
+T= 45 ID= 2180  G1 JBC Ladies’ Classic
+T= 45 ID= 2181  G1 JBC Sprint
+T= 45 ID= 2182  G3 Miyako Stakes
+T= 45 ID= 2183  G3 Musashino Stakes
+T= 45 ID= 2185  G1 Queen Elizabeth II Cup
+T= 46 ID= 2190  G1 Japan Cup
+T= 46 ID= 2191  G3 Keihan Hai
+T= 46 ID= 2192  G1 Mile Championship
+T= 47 ID= 2194  G3 Capella Stakes
+T= 47 ID= 2195  G3 Challenge Cup
+T= 47 ID= 2196  G1 Champions Cup
+T= 47 ID= 2197  G3 Chunichi Shimbun Hai
+T= 47 ID= 2202  G2 Stayers Stakes
+T= 47 ID= 2204  G3 Turquoise Stakes
+T= 48 ID= 2205  G1 Arima Kinen
+T= 48 ID= 2208  G2 Hanshin Cup
+T= 48 ID= 2209  G1 Tokyo Daishoten
+T= 49 ID= 2210  G3 Aichi Hai
+T= 49 ID= 2213  G3 Kyoto Kimpai
+T= 49 ID= 2215  G3 Nakayama Kimpai
+T= 49 ID= 2217  G2 Nikkei Shinshun Hai
+T= 50 ID= 2220  G2 American JCC
+T= 50 ID= 2221  G3 Negishi Stakes
+T= 50 ID= 2223  G3 Silk Road Stakes
+T= 50 ID= 2225  G2 Tokai Stakes
+T= 51 ID= 2227  G2 Kyoto Kinen
+T= 51 ID= 2229  G3 Tokyo Shimbun Hai
+T= 52 ID= 2232  G3 Diamond Stakes
+T= 52 ID= 2233  G1 February Stakes
+T= 52 ID= 2234  G3 Hankyu Hai
+T= 52 ID= 2236  G3 Kokura Daishoten
+T= 52 ID= 2237  G3 Kyoto Umamusume Stakes
+T= 52 ID= 2238  G2 Nakayama Kinen
+T= 53 ID= 2240  G2 Kinko Sho
+T= 53 ID= 2242  G3 Nakayama Umamusume Stakes
+T= 53 ID= 2244  G3 Ocean Stakes
+T= 54 ID= 2248  G2 Hanshin Daishoten
+T= 54 ID= 2249  G3 March Stakes
+T= 54 ID= 2250  G2 Nikkei Sho
+T= 54 ID= 2251  G1 Osaka Hai
+T= 54 ID= 2253  G1 Takamatsunomiya Kinen
+T= 55 ID= 2254  G3 Antares Stakes
+T= 55 ID= 2258  G2 Hanshin Umamusume Stakes
+T= 55 ID= 2260  G3 Lord Derby Challenge Trophy
+T= 56 ID= 2262  G3 Fukushima Umamusume Stakes
+T= 56 ID= 2263  G2 Milers Cup
+T= 56 ID= 2265  G1 Tenno Sho (Spring)
+T= 57 ID= 2268  G2 Keio Hai Spring Cup
+T= 57 ID= 2272  G3 Niigata Daishoten
+T= 57 ID= 2275  G1 Victoria Mile
+T= 58 ID= 2277  G3 Heian Stakes
+T= 58 ID= 2281  G2 Meguro Kinen
+T= 59 ID= 2282  G3 Epsom Cup
+T= 59 ID= 2283  G3 Mermaid Stakes
+T= 59 ID= 2284  G3 Naruo Kinen
+T= 59 ID= 2287  G1 Yasuda Kinen
+T= 60 ID= 2289  G3 Hakodate Sprint Stakes
+T= 60 ID= 2293  G1 Takarazuka Kinen
+T= 60 ID= 2294  G1 Teio Sho
+T= 61 ID= 2296  G3 CBC Sho
+T= 61 ID= 2297  G3 Hakodate Kinen
+T= 61 ID= 2300  G3 Procyon Stakes
+T= 61 ID= 2301  G3 Tanabata Sho
+T= 62 ID= 2303  G3 Chukyo Kinen
+T= 62 ID= 2305  G3 Ibis Summer Dash
+T= 62 ID= 2306  G3 Queen Stakes
+T= 63 ID= 2308  G3 Elm Stakes
+T= 63 ID= 2310  G3 Kokura Kinen
+T= 63 ID= 2312  G3 Sekiya Kinen
+T= 64 ID= 2315  G3 Keeneland Cup
+T= 64 ID= 2316  G3 Kitakyushu Kinen
+T= 64 ID= 2319  G2 Sapporo Kinen
+T= 65 ID= 2321  G2 Centaur Stakes
+T= 65 ID= 2323  G3 Keisei Hai Autumn Handicap
+T= 65 ID= 2324  G3 Niigata Kinen
+T= 65 ID= 2325  G2 Prix Foy
+T= 66 ID= 2328  G2 All Comers
+T= 66 ID= 2331  G3 Sirius Stakes
+T= 66 ID= 2332  G1 Sprinters Stakes
+T= 67 ID= 2333  G2 Fuchu Umamusume Stakes
+T= 67 ID= 2335  G2 Kyoto Daishoten
+T= 67 ID= 2336  G2 Mainichi Okan
+T= 68 ID= 2343  G2 Fuji Stakes
+T= 68 ID= 2346  G2 Swan Stakes
+T= 68 ID= 2347  G1 Tenno Sho (Autumn)
+T= 69 ID= 2348  G2 Copa Republica Argentina
+T= 69 ID= 2349  G3 Fukushima Kinen
+T= 69 ID= 2350  G1 JBC Classic
+T= 69 ID= 2351  G1 JBC Ladies’ Classic
+T= 69 ID= 2352  G1 JBC Sprint
+T= 69 ID= 2353  G3 Miyako Stakes
+T= 69 ID= 2354  G3 Musashino Stakes
+T= 69 ID= 2356  G1 Queen Elizabeth II Cup
+T= 70 ID= 2361  G1 Japan Cup
+T= 70 ID= 2362  G3 Keihan Hai
+T= 70 ID= 2363  G1 Mile Championship
+T= 71 ID= 2365  G3 Capella Stakes
+T= 71 ID= 2366  G3 Challenge Cup
+T= 71 ID= 2367  G1 Champions Cup
+T= 71 ID= 2368  G3 Chunichi Shimbun Hai
+T= 71 ID= 2373  G2 Stayers Stakes
+T= 71 ID= 2375  G3 Turquoise Stakes
+T= 72 ID= 2376  G1 Arima Kinen
+T= 72 ID= 2379  G2 Hanshin Cup
+T= 72 ID= 2380  G1 Tokyo Daishoten

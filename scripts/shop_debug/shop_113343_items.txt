@@ -1,0 +1,3 @@
+Guts Ankle Weights (conf=100.0, gy=509)
+Power Ankle Weights (conf=100.0, gy=652)
+Master Practice Guide (conf=100.0, gy=795)

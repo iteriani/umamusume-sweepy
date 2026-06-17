@@ -1,0 +1,4 @@
+Power Ankle Weights (conf=100.0, gy=509)
+Speed Ankle Weights (conf=100.0, gy=653)
+Master Practice Guide (conf=100.0, gy=796)
+Speed Training Application (conf=100.0, gy=941)

@@ -1,0 +1,8 @@
+Miracle Cure (conf=100.0, gy=509)
+Power Manual (conf=100.0, gy=652)
+Vita 20 (conf=100.0, gy=796)
+Master Cleat Hammer (conf=100.0, gy=940)
+Guts Ankle Weights (conf=100.0, gy=1084)
+Coaching Megaphone (conf=100.0, gy=1229)
+Guts Training Application (conf=100.0, gy=1373)
+Good-Luck Charm (conf=100.0, gy=1516)

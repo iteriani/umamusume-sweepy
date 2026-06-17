@@ -1,0 +1,6 @@
+Guts Scroll (conf=100.0, gy=508)
+Empowering Megaphone (conf=100.0, gy=654)
+Master Cleat Hammer (conf=100.0, gy=796)
+Pocket Planner (conf=100.0, gy=940)
+Reset Whistle (conf=100.0, gy=1083)
+Wit Training Application (conf=100.0, gy=1228)

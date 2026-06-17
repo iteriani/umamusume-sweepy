@@ -1,0 +1,7 @@
+Aroma Diffuser (conf=100.0, gy=508)
+Fluffy Pillow (conf=100.0, gy=653)
+Guts Manual (conf=100.0, gy=797)
+Power Ankle Weights (conf=100.0, gy=942)
+Stamina Ankle Weights (conf=100.0, gy=1086)
+Reporter's Binoculars (conf=100.0, gy=1230)
+Wit Training Application (conf=100.0, gy=1374)

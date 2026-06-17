@@ -1,0 +1,5 @@
+Grilled Carrots (conf=100.0, gy=509)
+Vita 20 (conf=100.0, gy=653)
+Power Notepad (conf=100.0, gy=797)
+Speed Manual (conf=100.0, gy=940)
+Motivating Megaphone (conf=100.0, gy=1085)

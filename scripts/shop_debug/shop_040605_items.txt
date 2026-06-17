@@ -1,0 +1,5 @@
+Rich Hand Cream (conf=100.0, gy=508)
+Stamina Ankle Weights (conf=100.0, gy=653)
+Speed Ankle Weights (conf=100.0, gy=797)
+Motivating Megaphone (conf=100.0, gy=941)
+Guts Training Application (conf=100.0, gy=1084)

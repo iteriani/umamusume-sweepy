@@ -1,0 +1,8 @@
+Stamina Scroll (conf=100.0, gy=508)
+Stamina Manual (conf=100.0, gy=652)
+Rich Hand Cream (conf=100.0, gy=796)
+Berry Sweet Cupcake (conf=100.0, gy=941)
+Artisan Cleat Hammer (conf=100.0, gy=1084)
+Guts Ankle Weights (conf=100.0, gy=1228)
+Speed Ankle Weights (conf=100.0, gy=1373)
+Wit Training Application (conf=100.0, gy=1517)

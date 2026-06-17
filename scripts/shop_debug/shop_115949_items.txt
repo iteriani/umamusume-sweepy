@@ -1,0 +1,6 @@
+Fluffy Pillow (conf=100.0, gy=509)
+Plain Cupcake (conf=100.0, gy=653)
+Guts Ankle Weights (conf=100.0, gy=797)
+Stamina Ankle Weights (conf=100.0, gy=940)
+Reporter's Binoculars (conf=100.0, gy=1084)
+Guts Training Application (conf=100.0, gy=1228)

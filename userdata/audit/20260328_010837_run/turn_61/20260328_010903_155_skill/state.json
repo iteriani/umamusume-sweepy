@@ -1,0 +1,556 @@
+{
+  "type": "skill_decision",
+  "decision": [
+    "Early Lead",
+    "Ignited Spirit PWR",
+    "Early Lead",
+    "Prudent Positioning"
+  ],
+  "turn_info": {
+    "date": 61,
+    "parse_train_info_finish": false,
+    "training_info_list": [
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      },
+      {
+        "speed_incr": 0,
+        "stamina_incr": 0,
+        "power_incr": 0,
+        "will_incr": 0,
+        "intelligence_incr": 0,
+        "skill_point_incr": 0,
+        "failure_rate": -1,
+        "support_card_info_list": [],
+        "relevant_count": 0
+      }
+    ],
+    "parse_main_menu_finish": false,
+    "uma_attribute": {
+      "speed": 496,
+      "stamina": 593,
+      "power": 517,
+      "will": 379,
+      "intelligence": 475,
+      "skill_point": 520
+    },
+    "remain_stamina": -1,
+    "motivation_level": 0,
+    "medic_room_available": false,
+    "race_available": "True",
+    "turn_operation": null,
+    "turn_info_logged": false,
+    "turn_learn_skill_done": false,
+    "aoharu_race_index": 0,
+    "mant_cupcake_checked": true,
+    "mant_coins_read": true
+  },
+  "skill_list": [
+    {
+      "skill_name": "Angling and Scheming",
+      "skill_name_raw": "Angling and Scheming",
+      "skill_cost": 0,
+      "priority": -1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": false
+    },
+    {
+      "skill_name": "Swinging Maestro",
+      "skill_name_raw": "Swinging Maestro",
+      "skill_cost": 0,
+      "priority": -1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": false
+    },
+    {
+      "skill_name": "Corner Recovery O",
+      "skill_name_raw": "Corner Recovery O",
+      "skill_cost": 0,
+      "priority": -1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": false
+    },
+    {
+      "skill_name": "Focus",
+      "skill_name_raw": "Focus",
+      "skill_cost": 0,
+      "priority": -1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": false
+    },
+    {
+      "skill_name": "Fast-Paced",
+      "skill_name_raw": "Fast-Paced",
+      "skill_cost": 0,
+      "priority": -1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": false
+    },
+    {
+      "skill_name": "Groundwork",
+      "skill_name_raw": "Groundwork",
+      "skill_cost": 0,
+      "priority": -1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": false
+    },
+    {
+      "skill_name": "Early Lead",
+      "skill_name_raw": "Early Lead",
+      "skill_cost": 108,
+      "priority": 0,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Early Lead",
+      "skill_name_raw": "Early Lead",
+      "skill_cost": 108,
+      "priority": 0,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Front Runner Savvy ",
+      "skill_name_raw": "Front Runner Savvy",
+      "skill_cost": 130,
+      "priority": 0,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Ignited Spirit PWR",
+      "skill_name_raw": "Ignited Spirit PWR",
+      "skill_cost": 180,
+      "priority": 0,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Corner Adept O",
+      "skill_name_raw": "Corner Adept",
+      "skill_cost": 180,
+      "priority": 1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Prudent Positioning",
+      "skill_name_raw": "Prudent Positioning",
+      "skill_cost": 72,
+      "priority": 1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 5
+    },
+    {
+      "skill_name": "Prudent Positioning",
+      "skill_name_raw": "Prudent Positioning",
+      "skill_cost": 72,
+      "priority": 1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Escape Artist",
+      "skill_name_raw": "Escape Artist",
+      "skill_cost": 180,
+      "priority": 1,
+      "gold": true,
+      "subsequent_skill": "Early Lead",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Front Runner Straightaways O",
+      "skill_name_raw": "Front Runner Straightaways",
+      "skill_cost": 117,
+      "priority": 1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Glittering Star",
+      "skill_name_raw": "Glittering Star",
+      "skill_cost": 130,
+      "priority": 1,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 4
+    },
+    {
+      "skill_name": "Behold Thine Emperor's Divine Migh",
+      "skill_name_raw": "",
+      "skill_cost": 180,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Fall Runner O",
+      "skill_name_raw": "",
+      "skill_cost": 81,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Professor of Curvature",
+      "skill_name_raw": "",
+      "skill_cost": 342,
+      "priority": 2,
+      "gold": true,
+      "subsequent_skill": "Corner Adept O",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Concentration",
+      "skill_name_raw": "",
+      "skill_cost": 140,
+      "priority": 2,
+      "gold": true,
+      "subsequent_skill": "Focus",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Nimble Navigator",
+      "skill_name_raw": "",
+      "skill_cost": 135,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Nimble Navigator",
+      "skill_name_raw": "",
+      "skill_cost": 135,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Speed Star",
+      "skill_name_raw": "",
+      "skill_cost": 306,
+      "priority": 2,
+      "gold": true,
+      "subsequent_skill": "Speed Star",
+      "available": true,
+      "hint_level": 3
+    },
+    {
+      "skill_name": "Speed Star",
+      "skill_name_raw": "",
+      "skill_cost": 306,
+      "priority": 2,
+      "gold": true,
+      "subsequent_skill": "Prepared to Pass",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Prepared to Pass",
+      "skill_name_raw": "",
+      "skill_cost": 180,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "On Your Left!",
+      "skill_name_raw": "",
+      "skill_cost": 842,
+      "priority": 2,
+      "gold": true,
+      "subsequent_skill": "On Your Left!",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "On Your Left!",
+      "skill_name_raw": "",
+      "skill_cost": 342,
+      "priority": 2,
+      "gold": true,
+      "subsequent_skill": "Slick Surge",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Slick Surge",
+      "skill_name_raw": "",
+      "skill_cost": 180,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Standing By",
+      "skill_name_raw": "",
+      "skill_cost": 162,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Straightaway Spurt",
+      "skill_name_raw": "",
+      "skill_cost": 117,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 4
+    },
+    {
+      "skill_name": "Updrafters",
+      "skill_name_raw": "",
+      "skill_cost": 144,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Updrafters",
+      "skill_name_raw": "",
+      "skill_cost": 44,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Rosy Outlook",
+      "skill_name_raw": "",
+      "skill_cost": 144,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Rosy Outlook",
+      "skill_name_raw": "",
+      "skill_cost": 44,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Up-Tempo",
+      "skill_name_raw": "",
+      "skill_cost": 144,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Up-Tempo",
+      "skill_name_raw": "",
+      "skill_cost": 44,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Steadfast",
+      "skill_name_raw": "",
+      "skill_cost": 128,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 2
+    },
+    {
+      "skill_name": "Extra Tank",
+      "skill_name_raw": "",
+      "skill_cost": 160,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 0
+    },
+    {
+      "skill_name": "Shifting Gears",
+      "skill_name_raw": "",
+      "skill_cost": 128,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 2
+    },
+    {
+      "skill_name": "Medium Straightaways O",
+      "skill_name_raw": "",
+      "skill_cost": 90,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "Second Wind",
+      "skill_name_raw": "",
+      "skill_cost": 162,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    },
+    {
+      "skill_name": "All I've Got",
+      "skill_name_raw": "",
+      "skill_cost": 144,
+      "priority": 2,
+      "gold": false,
+      "subsequent_skill": "",
+      "available": true,
+      "hint_level": 1
+    }
+  ],
+  "targets_bought": [
+    "Early Lead",
+    "Ignited Spirit PWR",
+    "Early Lead",
+    "Prudent Positioning"
+  ],
+  "skill_points": 520,
+  "mant_coins": 24,
+  "mant_afflictions": [],
+  "mant_owned_items": [
+    [
+      "Berry Sweet Cupcake",
+      1
+    ],
+    [
+      "Coaching Megaphone",
+      1
+    ],
+    [
+      "Good-Luck Charm",
+      1
+    ],
+    [
+      "Guts Ankle Weights",
+      1
+    ],
+    [
+      "Master Cleat Hammer",
+      3
+    ],
+    [
+      "Motivating Megaphone",
+      4
+    ],
+    [
+      "Plain Cupcake",
+      1
+    ],
+    [
+      "Reset Whistle",
+      5
+    ],
+    [
+      "Rich Hand Cream",
+      1
+    ],
+    [
+      "Speed Ankle Weights",
+      1
+    ]
+  ]
+}

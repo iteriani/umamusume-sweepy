@@ -1,0 +1,6 @@
+Good-Luck Charm (conf=100.0, gy=508)
+Fluffy Pillow (conf=100.0, gy=653)
+Speed Manual (conf=100.0, gy=797)
+Yummy Cat Food (conf=100.0, gy=941)
+Speed Ankle Weights (conf=100.0, gy=1085)
+Coaching Megaphone (conf=100.0, gy=1229)

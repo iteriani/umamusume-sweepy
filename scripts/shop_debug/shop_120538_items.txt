@@ -1,0 +1,4 @@
+Rich Hand Cream (conf=100.0, gy=508)
+Stamina Ankle Weights (conf=100.0, gy=653)
+Stamina Ankle Weights (conf=100.0, gy=797)
+Stamina Manual (conf=66.7, gy=1010)
